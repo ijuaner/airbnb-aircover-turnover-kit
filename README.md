@@ -33,6 +33,9 @@ Maintained by [TurnSeal](https://turnseal.newideas.cc/?utm_source=github&utm_med
 - **Free Tool (No Login)**: Upload Before/After photos + a Spanish or English cleaner note to generate a SHA-256 & UTC-sealed **AirCover Claim Packet PDF** in 15 seconds → [turnseal.newideas.cc/tools/aircover-packet](https://turnseal.newideas.cc/tools/aircover-packet?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
 - **Bringing Your Own Cleaners?**: Compare flat-rate photo verification vs. per-property apps → [TurnSeal vs Turno](https://turnseal.newideas.cc/compare/turno-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [TurnSeal vs Breezeway](https://turnseal.newideas.cc/compare/breezeway-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
 
+
+- **Deep-Dive Host Guides**: [VRBO Damage Claim & Security Deposit Evidence Checklist](https://turnseal.newideas.cc/guides/vrbo-damage-claim-evidence?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [Why WhatsApp & SMS Strip Photo EXIF Timestamps](https://turnseal.newideas.cc/guides/whatsapp-exif-airbnb-claims?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
+
 ## License
 
 MIT — free to copy, print, adapt, and share with your hosting or cleaning team.

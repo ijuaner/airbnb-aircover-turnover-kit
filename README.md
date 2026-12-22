@@ -6,9 +6,9 @@
 [![EXIF Checker](https://img.shields.io/badge/Free_Tool-Photo_Timestamp_Checker-6366f1?style=for-the-badge)](https://turnseal.newideas.cc/tools/photo-exif-checker?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
 [![Bilingual Demo](https://img.shields.io/badge/Demo-EN%2FES_Cleaner_Magic_Link-0f172a?style=for-the-badge)](https://turnseal.newideas.cc/c/demo-oceanview-2b2b?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
 
-Open-source operational templates for **Airbnb, VRBO, and Booking.com hosts, co-hosts, and independent short-term rental (STR) cleaning teams** who want to stop losing damage claims over missing pre-check-in photos, stripped WhatsApp EXIF timestamps, flat-fine denials, or English/Spanish communication gaps.
+Open-source operational templates and **zero-dependency offline Node.js CLIs** for **Airbnb, VRBO, and Booking.com hosts, co-hosts, and independent short-term rental (STR) cleaning teams** who want to stop losing damage claims over missing pre-check-in photos, stripped WhatsApp EXIF timestamps, flat-fine denials, or English/Spanish communication gaps.
 
-Maintained by [TurnSeal](https://turnseal.newideas.cc/?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit).
+Maintained by [TurnSeal](https://turnseal.newideas.cc/?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) (free Starter tier, **$12 one-time Single Claim Pass**, or flat monthly plans for up to 10–30 units).
 
 ---
 
@@ -26,6 +26,29 @@ Maintained by [TurnSeal](https://turnseal.newideas.cc/?utm_source=github&utm_med
 
 ---
 
+## Offline Zero-Dependency CLI Tools (Node.js 18+)
+
+Audit turnover photos and compute claim cutoffs/depreciation locally on your own machine—no external packages, no network calls, and no photo uploads:
+
+```bash
+# 1. Inspect a photo or folder of cleaner photos for stripped WhatsApp EXIF timestamps
+node bin/check-photo-exif.mjs ./turnover-photos --strict
+node bin/check-photo-exif.mjs --demo --json
+
+# 2. Calculate 14-day AirCover / VRBO / Booking.com cutoff, ACV depreciation, and flat-fine risk
+node bin/calc-aircover-claim.mjs \
+  --checkout 2026-12-20 \
+  --next-checkin 2026-12-21 \
+  --platform airbnb \
+  --item "Ozone odor remediation:remediation:1:195" \
+  --item "Wool area rug replacement:replacement:1:340:1.5:5"
+
+# Run the built-in unit test suite
+npm test
+```
+
+---
+
 ## Free Interactive Web Tools (No Login Required)
 
 1. **[15-Second AirCover / VRBO Claim PDF Generator](https://turnseal.newideas.cc/tools/aircover-packet?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)** — Upload Before/After photos + an English or Spanish cleaner note to build a tamper-proof, timestamped evidence packet PDF.
@@ -39,7 +62,7 @@ Maintained by [TurnSeal](https://turnseal.newideas.cc/?utm_source=github&utm_med
 ## Deep-Dive Host Guides & Comparisons
 
 - **Evidence & Claim Playbooks**: [7 Reasons AirCover Claims Get Denied](https://turnseal.newideas.cc/guides/aircover-claim-denied-checklist?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [Booking.com Damage Claim Checklist](https://turnseal.newideas.cc/guides/booking-com-damage-claim-evidence?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [Excessive Mess & Extra Cleaning Claims](https://turnseal.newideas.cc/guides/airbnb-extra-cleaning-fee-aircover-claim?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [Pet Damage & Unauthorized Pet Claims](https://turnseal.newideas.cc/guides/airbnb-pet-damage-aircover-claim?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [Airbnb Smoke Damage Claim Proof](https://turnseal.newideas.cc/guides/airbnb-guest-smoke-damage-claim?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [VRBO Damage Deposit Evidence Checklist](https://turnseal.newideas.cc/guides/vrbo-damage-claim-evidence?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [Why WhatsApp Strips EXIF Timestamps](https://turnseal.newideas.cc/guides/whatsapp-exif-airbnb-claims?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
-- **Cleaner Workflow & Alternatives**: [Best Airbnb Cleaner Photo App (No Download)](https://turnseal.newideas.cc/guides/airbnb-cleaner-photo-app-no-download?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [TurnSeal vs Turno (Flat Pricing vs Per-Property)](https://turnseal.newideas.cc/compare/turno-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [TurnSeal vs Breezeway](https://turnseal.newideas.cc/compare/breezeway-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
+- **Cleaner Workflow & Alternatives**: [Best Airbnb Cleaner Photo App (No Download)](https://turnseal.newideas.cc/guides/airbnb-cleaner-photo-app-no-download?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [TurnSeal vs Turno (Flat Pricing vs Per-Property)](https://turnseal.newideas.cc/compare/turno-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [TurnSeal vs Properly (No Cleaner App & Flat Pricing)](https://turnseal.newideas.cc/compare/properly-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit) · [TurnSeal vs Breezeway](https://turnseal.newideas.cc/compare/breezeway-alternative?utm_source=github&utm_medium=readme&utm_campaign=aircover_kit)
 
 ## License
 

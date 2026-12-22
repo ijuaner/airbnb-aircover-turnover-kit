@@ -1,0 +1,32 @@
+{
+  "name": "airbnb-aircover-turnover-kit",
+  "version": "1.4.0",
+  "description": "Free open-source Airbnb AirCover, VRBO, and Booking.com turnover checklists, escalation templates, and zero-dependency offline photo EXIF & claim calculation CLIs.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "check-photo-exif": "./bin/check-photo-exif.mjs",
+    "calc-aircover-claim": "./bin/calc-aircover-claim.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "airbnb",
+    "aircover",
+    "vrbo",
+    "booking-com",
+    "short-term-rental",
+    "exif",
+    "turnover-checklist",
+    "damage-claim"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ijuaner/airbnb-aircover-turnover-kit.git"
+  },
+  "homepage": "https://turnseal.newideas.cc/tools"
+}
